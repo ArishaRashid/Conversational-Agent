@@ -1,17 +1,31 @@
-# Secrets — never commit
+# Secrets — never commit (config loads "env" then ".env")
 env
 .env
 .env.local
 .env.*.local
-
-# Keep the sample template tracked
 !.env.example
 
 # Python
 __pycache__/
+*.py[codz]
+*$py.class
 *.pyc
 .venv/
 venv/
+env/
+ENV/
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
 
 # IDE / OS
 .idea/
@@ -19,3 +33,11 @@ venv/
 !.vscode/launch.json
 Thumbs.db
 .DS_Store
+
+# Logs / local db
+*.log
+db.sqlite3
+
+# Cursor
+.cursorignore
+.cursorindexingignore
