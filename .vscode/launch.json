@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Server (port 5002)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/server.py",
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PORT": "5002"
+      },
+      "console": "integratedTerminal",
+      "justMyCode": false
+    }
+  ]
+}

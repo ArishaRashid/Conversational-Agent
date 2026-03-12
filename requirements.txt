@@ -1,0 +1,23 @@
+# WebRTC and async server
+aiortc>=1.6.0
+aiohttp>=3.9.0
+av>=10.0.0
+
+# Azure Speech (STT + TTS)
+azure-cognitiveservices-speech>=1.34.0
+
+# Audio processing (resampling for Azure Speech format)
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Config
+python-dotenv>=1.0.0
+
+# Optional: for LLM responses
+openai>=1.0.0
+
+# Optional: for MCP backend (pip install mcp)
+# mcp>=1.0.0
+
+# LangGraph: state management for voice session
+langgraph>=0.2.0

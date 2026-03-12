@@ -1,0 +1,21 @@
+# Secrets — never commit
+env
+.env
+.env.local
+.env.*.local
+
+# Keep the sample template tracked
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/launch.json
+Thumbs.db
+.DS_Store

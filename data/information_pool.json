@@ -1,0 +1,29 @@
+{
+  "_comment": "Add your Q&A pairs here. The LLM will match user queries to the closest entry.",
+  "entries": [
+    {
+      "query": "show me the sales in uae cg in august 2025",
+      "answer": "Total Sales - August 2025 (UAE CG):\nDHS 235,675,978.15"
+    },
+    {
+      "query": "how is it compared with the previous year?",
+      "answer": "Sales Comparison by Business Unit - August (UAE CG):\n2024: DHS 214,653,711.28\n2025: DHS 235,675,978.15\nDifference: DHS 21,022,266.87\nPercent Change: 9.8%"
+    },
+    {
+      "query": "and what was the index?",
+      "answer": "Sales Index for UAE CG - August 2025 (UAE):\n2024: DHS 214,653,711.28\n2025: DHS 235,675,978.15\nSales Index: 109.79"
+    },
+    {
+      "query": "which are the top 5 brands?",
+      "answer": "Top 5 Brands - August 2025 (UAE | CG):\nTide - DHS 27,388,740.00\nAriel - DHS 26,187,540.00\nPampers - DHS 17,439,590.00\nAptamil - DHS 15,567,440.00\nAlways - DHS 12,697,780.00"
+    },
+    {
+      "query": "what about Lebanon",
+      "answer": "Top 5 Brands in Lebanon - August 2025:\n- Ariel - USD 867,880.57\n- Head & Shoulders - USD 713,605.12\n- Pantene - USD 711,091.68\n- Pringles - USD 541,608.83\n- Ariel Liquid - USD 476,548.95"
+    },
+    {
+      "query": "sales by market in 2025",
+      "answer": "Total Sales by Market - 2025:\n- UAE: USD 992.40M\n- Lebanon: USD 119.92M\n- KSA: USD 104.89M\n- UK: USD 76.12M\n- Turkey: USD 62.74M\n- Jordan: USD 59.74M\n- Germany: USD 49.74M\n- Morocco: USD 31.01M\n- Ivory Coast: USD 19.49M\n- Ghana: USD 11.95M\n- Nigeria: USD 9.54M\n- France: USD 3.74M\n- Senegal: USD 0.00\n- All Markets: USD 1.54B"
+    }
+  ]
+}
